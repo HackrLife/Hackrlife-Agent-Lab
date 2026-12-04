@@ -16,7 +16,8 @@ export type Sector =
   | "Automotive"
   | "Appointments"
   | "Accommodation"
-  | "Local orders";
+  | "Local orders"
+  | "Software teams";
 
 export type Outcome =
   | "Capture enquiries"
@@ -24,7 +25,8 @@ export type Outcome =
   | "Fill capacity"
   | "Grow repeat business"
   | "Manage orders"
-  | "Reminders and follow-ups";
+  | "Reminders and follow-ups"
+  | "Control agent actions";
 
 export const SECTORS: Sector[] = [
   "Home services",
@@ -32,6 +34,7 @@ export const SECTORS: Sector[] = [
   "Appointments",
   "Accommodation",
   "Local orders",
+  "Software teams",
 ];
 
 export const OUTCOMES: Outcome[] = [
@@ -41,6 +44,7 @@ export const OUTCOMES: Outcome[] = [
   "Grow repeat business",
   "Manage orders",
   "Reminders and follow-ups",
+  "Control agent actions",
 ];
 
 /* ------------------------------ Schematic ------------------------------ */

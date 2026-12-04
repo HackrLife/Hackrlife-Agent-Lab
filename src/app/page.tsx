@@ -15,6 +15,7 @@ const SECTOR_BLURB: Record<string, string> = {
   Appointments: "Cancelled slots and customers who don’t come back.",
   Accommodation: "Unanswered enquiries and unsold room nights.",
   "Local orders": "Incomplete custom orders and missed repeat orders.",
+  "Software teams": "Agents that merge code or move money with standing keys.",
 };
 
 export default function HomePage() {
@@ -54,7 +55,7 @@ export default function HomePage() {
           title="Built around the problem you actually have"
           intro="Each solution starts from a measurable problem in a specific kind of small business."
         />
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {SECTORS.map((s, i) => (
             <Link
               key={s}
@@ -64,7 +65,7 @@ export default function HomePage() {
             >
               <div>
                 <span className="font-mono text-[11px] uppercase tracking-wide text-ink-500 dark:text-paper/50">
-                  {String(i + 1).padStart(2, "0")} · {products.filter((p) => p.sectors.includes(s)).length} solutions
+                  {String(i + 1).padStart(2, "0")} · {products.filter((p) => p.sectors.includes(s)).length} solution{products.filter((p) => p.sectors.includes(s)).length === 1 ? "" : "s"}
                 </span>
                 <h3 className="mt-2 font-display text-lg font-semibold text-ink-900 dark:text-paper">{s}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-ink-600 dark:text-paper/70">{SECTOR_BLURB[s]}</p>

@@ -12,6 +12,7 @@ import { hotelConcierge } from "./products/hotel-concierge";
 import { leadToSale } from "./products/lead-to-sale";
 import { occasionReminders } from "./products/occasion-reminders";
 import { orderAssistant } from "./products/order-assistant";
+import { privilegeActionAgent } from "./products/privilege-action-agent";
 import { quoteFollowUp } from "./products/quote-follow-up";
 import { rebookingManager } from "./products/rebooking-manager";
 import { repairApprovals } from "./products/repair-approvals";
@@ -36,6 +37,7 @@ export const products: Product[] = [
   leadToSale,
   occasionReminders,
   orderAssistant,
+  privilegeActionAgent,
   quoteFollowUp,
   rebookingManager,
   repairApprovals,
