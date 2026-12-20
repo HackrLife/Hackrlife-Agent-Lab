@@ -144,3 +144,9 @@ The product then appears on the home page, in the catalogue, in the filters and 
 ---
 
 Built by **Dev Das** · [hackrlife.com](https://hackrlife.com) · consult: `dev@hackrlife.com`
+
+---
+
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Demos run on synthetic or sample data. No real customer or company data is used.
